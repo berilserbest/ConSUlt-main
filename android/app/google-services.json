@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "320763368802",
+    "project_id": "consultcs310",
+    "storage_bucket": "consultcs310.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320763368802:android:f87b620e9c6e29d972083b",
+        "android_client_info": {
+          "package_name": "com.example.consult"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBp5jgtecpEP77W_aMJMjFQwuohGW2xNK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320763368802:android:112dea2446c686ad72083b",
+        "android_client_info": {
+          "package_name": "com.example.consult_son"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBp5jgtecpEP77W_aMJMjFQwuohGW2xNK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
